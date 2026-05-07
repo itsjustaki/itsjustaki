@@ -1,0 +1,47 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;family=DM+Sans:wght@400&amp;family=JetBrains+Mono:wght@400&amp;display=swap');
+    </style>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5C3D"/>
+      <stop offset="70%" stop-color="#FFD060"/>
+      <stop offset="100%" stop-color="#80D8A8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5C3D" stop-opacity="0.15"/>
+      <stop offset="70%" stop-color="#FFD060" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#80D8A8" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="waveGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5C3D" stop-opacity="0.08"/>
+      <stop offset="70%" stop-color="#FFD060" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#80D8A8" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Light background -->
+  <rect width="1200" height="300" fill="#FAF9F6"/>
+
+  <!-- Large decorative wave — bottom, subtle fill -->
+  <path
+    d="M 0,260 C 80,230 160,280 240,250 C 320,220 400,270 480,240 C 560,210 640,260 720,230 C 800,200 880,250 960,220 C 1040,190 1120,240 1200,210 L 1200,300 L 0,300 Z"
+    fill="url(#waveGrad3)"
+  />
+
+  <!-- Medium decorative wave — mid-bottom -->
+  <path
+    d="M 0,270 C 100,240 200,290 300,260 C 400,230 500,280 600,250 C 700,220 800,270 900,240 C 1000,210 1100,260 1200,230"
+    stroke="url(#waveGrad2)"
+    stroke-width="2"
+    fill="none"
+  />
+
+  <!-- Center text -->
+  <text x="600" y="85" text-anchor="middle" fill="#A8A29E" font-family="'Libre Baskerville', Georgia, serif" font-size="18">Learn it. Build it. Ship it.</text>
+  <text x="600" y="140" text-anchor="middle" fill="#292524" font-family="'DM Sans', sans-serif" font-size="48" font-weight="700">Akihito Tamura</text>
+  <text x="600" y="180" text-anchor="middle" fill="#78716C" font-family="'DM Sans', sans-serif" font-size="18">Product Marketer &amp; Builder</text>
+
+  <!-- Accent underline — gradient matching Swellpulse wave -->
+  <rect x="530" y="195" width="140" height="3" rx="1.5" fill="url(#waveGrad)"/>
+</svg>
